@@ -1,6 +1,8 @@
 # markdown-it-paged
 
-A **markdown-it** extension that lets authors opt-in to print/layout structure using lightweight `@` markers:
+A **markdown-it** extension that lets authors opt-in to print/layout structure using lightweight `@` markers. It is part of [Gutterpress](https://dimm.city/tools/gutterpress), the print engine the [Dimm City RPG](https://dimm.city) books are set in.
+
+Markers:
 
 - `@chapter` → opens a chapter wrapper
 - `@spread` → opens a spread wrapper
